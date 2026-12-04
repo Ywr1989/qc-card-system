@@ -66,7 +66,7 @@ footer{text-align:center;font-size:11.5px;color:#9aa4b2;padding:6px 16px 30px;li
 </head><body>
 <header>
   <h1>交付情况速览</h1>
-  <div class="m"><span>丰康塑料厂 · 内部使用</span><span>共 134 个品号 · 5 家客户</span><span>数据更新：2026/12/4 20:00:05<b id="ago" style="font-weight:600;opacity:.9"></b></span></div>
+  <div class="m"><span>丰康塑料厂 · 内部使用</span><span>共 134 个品号 · 5 家客户</span><span>数据更新：2026/12/4 20:12:52<b id="ago" style="font-weight:600;opacity:.9"></b></span></div>
 </header>
 <div class="wrap">
   
@@ -77,7 +77,7 @@ footer{text-align:center;font-size:11.5px;color:#9aa4b2;padding:6px 16px 30px;li
     <div class="card"><div class="v" style="color:var(--yellow)">0</div><div class="l">未交完·少量</div></div>
     <div class="card"><div class="v" style="color:var(--green)">106</div><div class="l">已交完</div></div>
     <div class="card"><div class="v" style="color:var(--orange)">8</div><div class="l">超交待核</div></div>
-    <div class="card"><div class="v" style="color:var(--red)">191,526</div><div class="l">待交合计（片）</div></div>
+    <div class="card"><div class="v" style="color:var(--red)">187,426</div><div class="l">待交合计（片）</div></div>
   </div>
 
   <div class="bar">
@@ -156,24 +156,6 @@ footer{text-align:center;font-size:11.5px;color:#9aa4b2;padding:6px 16px 30px;li
   <td class="num">10,061</td>
   <td class="num big v-red">9,939</td>
   <td><span class="st st-red">未交完</span></td>
-</tr><tr class="r-red" data-st="red" data-cl="李总" data-pn="5510-PC-T-P000-5164">
-  <td>李总</td>
-  <td class="pn">5510-PC-T-P000-5164</td>
-  <td class="spc">5510-通用PC-透明-不印刷-515164</td>
-  <td>不印刷</td>
-  <td class="num">37,250</td>
-  <td class="num">30,318</td>
-  <td class="num big v-red">6,932</td>
-  <td><span class="st st-red">未交完</span></td>
-</tr><tr class="r-red" data-st="red" data-cl="李总" data-pn="5510-PC-BK-P002a-5164">
-  <td>李总</td>
-  <td class="pn">5510-PC-BK-P002a-5164</td>
-  <td class="spc">5510-通用PC-黑色-印刷002a-515164</td>
-  <td>18717 白</td>
-  <td class="num">24,750</td>
-  <td class="num">19,770</td>
-  <td class="num big v-red">4,980</td>
-  <td><span class="st st-red">未交完</span></td>
 </tr><tr class="r-red" data-st="red" data-cl="凯崴" data-pn="5510P-E/ABS01-TP-P000-KW">
   <td>凯崴</td>
   <td class="pn">5510P-E/ABS01-TP-P000-KW</td>
@@ -183,6 +165,15 @@ footer{text-align:center;font-size:11.5px;color:#9aa4b2;padding:6px 16px 30px;li
   <td class="num">15,100</td>
   <td class="num big v-red">4,900</td>
   <td><span class="st st-red">未交完</span></td>
+</tr><tr class="r-red" data-st="red" data-cl="李总" data-pn="5510-PC-T-P000-5164">
+  <td>李总</td>
+  <td class="pn">5510-PC-T-P000-5164</td>
+  <td class="spc">5510-通用PC-透明-不印刷-515164</td>
+  <td>不印刷</td>
+  <td class="num">37,250</td>
+  <td class="num">32,368</td>
+  <td class="num big v-red">4,882</td>
+  <td><span class="st st-red">未交完</span></td>
 </tr><tr class="r-red" data-st="red" data-cl="凯崴" data-pn="20CTB2IN-PP03-T-P000-KW">
   <td>凯崴</td>
   <td class="pn">20CTB2IN-PP03-T-P000-KW</td>
@@ -191,6 +182,15 @@ footer{text-align:center;font-size:11.5px;color:#9aa4b2;padding:6px 16px 30px;li
   <td class="num">6,424</td>
   <td class="num">2,819</td>
   <td class="num big v-red">3,605</td>
+  <td><span class="st st-red">未交完</span></td>
+</tr><tr class="r-red" data-st="red" data-cl="李总" data-pn="5510-PC-BK-P002a-5164">
+  <td>李总</td>
+  <td class="pn">5510-PC-BK-P002a-5164</td>
+  <td class="spc">5510-通用PC-黑色-印刷002a-515164</td>
+  <td>18717 白</td>
+  <td class="num">24,750</td>
+  <td class="num">21,820</td>
+  <td class="num big v-red">2,930</td>
   <td><span class="st st-red">未交完</span></td>
 </tr><tr class="r-red" data-st="red" data-cl="林总" data-pn="WB4IN-PP03-T-P000-BLK">
   <td>林总</td>
@@ -1340,5 +1340,5 @@ document.querySelectorAll('.chip').forEach(function (c) {
 document.getElementById('cl').onchange = function (e) { cl = e.target.value; apply(); };
 document.getElementById('q').oninput = function (e) { q = (e.target.value || '').trim().toLowerCase(); apply(); };
 </script>
-<script>(function(){var T=1796385605170;function f(){var s=Math.floor((Date.now()-T)/1000),t="";if(s>=0){if(s<60)t="（刚刚）";else if(s<3600)t="（"+Math.floor(s/60)+" 分钟前）";else if(s<86400){var h=Math.floor(s/3600),m=Math.floor(s%3600/60);t="（"+h+" 小时"+(m?" "+m+" 分钟":"")+"前）";}else t="（"+Math.floor(s/86400)+" 天前）";}var e=document.getElementById("ago");if(e)e.textContent=t;}f();setInterval(f,30000);})();</script>
+<script>(function(){var T=1796386372410;function f(){var s=Math.floor((Date.now()-T)/1000),t="";if(s>=0){if(s<60)t="（刚刚）";else if(s<3600)t="（"+Math.floor(s/60)+" 分钟前）";else if(s<86400){var h=Math.floor(s/3600),m=Math.floor(s%3600/60);t="（"+h+" 小时"+(m?" "+m+" 分钟":"")+"前）";}else t="（"+Math.floor(s/86400)+" 天前）";}var e=document.getElementById("ago");if(e)e.textContent=t;}f();setInterval(f,30000);})();</script>
 </body></html>
